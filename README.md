@@ -2,7 +2,7 @@
 
 Python based tool for processing website files for maximum efficiency on hosted speed and bandwidth. Also applies versioning to file names in order to allow hosting to have maximum cache for `.css` `.js`, automatically adds a version number to files and smartly incredments by 0.0.1. 
 
-I intentionally built this for a website project I was/am working on called `DragonsRealm` (You can see this on my main GitHub profile). My intention was to try and optimise web files that are hosted via a free tier plan on Firebase. With some changes to headers, Firebase supports features like choosing how long certain file types (css, html, etc.) are cached for or not cached at all, and also serves files such as .br compressed web files.
+I intentionally built this for a website project I was/am working. My intention was to try and optimise web files that are hosted via a free tier plan on Firebase. With some changes to headers, Firebase supports features like choosing how long certain file types (css, html, etc.) are cached for or not cached at all, and also serves files such as .br compressed web files.
 
 Most website projects should be able to use these python files even though they intended for a specific project in mind, it "should" apply to most website projects.
 
